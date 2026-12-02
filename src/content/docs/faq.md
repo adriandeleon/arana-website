@@ -19,8 +19,9 @@ asking. The Source tab (`cmd:request.tab.source`) shows a request's lines as the
 ### Does it work with the JetBrains HTTP Client's files?
 
 Yes: `.http` and `.rest` files, `http-client.env.json` and `http-client.private.env.json`, `{{variables}}`,
-`# @name`, response handlers and `>>` files are the same format. What the engine doesn't run (gRPC, WebSocket
-and GraphQL requests) is listed in the sidebar and reported when you send it.
+`# @name`, response handlers, `>>` files and `GRAPHQL` requests are the same format (see
+[GraphQL](/docs/requests#graphql)). What the engine doesn't run (gRPC, WebSocket and GraphQL subscriptions) is
+listed in the sidebar and reported when you send it.
 
 ### Why does a request say a variable was sent empty?
 

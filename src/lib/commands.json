@@ -1333,7 +1333,7 @@
         {
           "id": "help.shortcuts",
           "title": "Keyboard shortcuts",
-          "description": "Lists every command with its shortcut.",
+          "description": "Opens Settings › Keyboard: every command with its category and shortcut, searchable.",
           "keys": {
             "cua": [
               "F1"

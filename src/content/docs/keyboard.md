@@ -6,7 +6,7 @@ order: 10
 ---
 
 Everything Arana does is a command, every command is in the palette, and most have a key. The empty response
-pane shows the main ones, and `cmd:help.shortcuts` lists them all.
+pane shows the main ones, and `cmd:help.shortcuts` opens Settings → Keyboard, with every one of them.
 
 ![The response pane's keyboard reminder](/screenshots/keyboard-first.png)
 
