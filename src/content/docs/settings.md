@@ -17,7 +17,7 @@ saved at once: there is no OK button. Every setting is also a command in the pal
 | Requests & scripts | where Node.js is (Browse, or Detect on your `PATH`) and how long a script may run |
 | History | sharing the response history with Editora, where it is kept, and clearing the open file's |
 | Trusted folders | the folders whose secrets and scripts are used without asking; `Delete` removes one |
-| Keyboard | the keymap (CUA or Emacs) and every command's key: see [Keyboard and keymaps](/docs/keyboard) |
+| Keyboard | the keymap (CUA, Emacs, IntelliJ, VS Code or Sublime Text) and every command's key: see [Keyboard and keymaps](/docs/keyboard) |
 | Updates | the once-a-day check for a new version (on by default), and Check now |
 | Backup | export your settings to a `.zip`, or import them from one |
 

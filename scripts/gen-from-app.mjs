@@ -81,6 +81,8 @@ const asList = (v) => (v == null ? [] : Array.isArray(v) ? v : [v]).map(pretty);
 const cua = keymap("cua");
 const mac = keymap("cua.mac");
 const emacs = keymap("emacs");
+// The editors' keymaps (KBD-10), for the docs check: a chord the docs quote from one of them is real.
+const editors = Object.fromEntries(["intellij", "vscode", "sublime"].map((k) => [k, keymap(k)]));
 
 const ids = Object.keys(catalog)
   .filter((k) => k.startsWith("command.") && !k.endsWith(".desc"))
@@ -94,7 +96,12 @@ for (const id of ids) {
     id,
     title: catalog[`command.${id}`],
     description: catalog[`command.${id}.desc`] ?? "",
-    keys: { cua: asList(cua[id]), mac: asList(mac[id]), emacs: asList(emacs[id]) },
+    keys: {
+      cua: asList(cua[id]),
+      mac: asList(mac[id]),
+      emacs: asList(emacs[id]),
+      ...Object.fromEntries(Object.entries(editors).map(([k, m]) => [k, asList(m[id])])),
+    },
   });
 }
 const commandGroups = Object.keys(groups)

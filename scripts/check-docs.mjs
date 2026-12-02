@@ -17,8 +17,13 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const { commandGroups } = JSON.parse(readFileSync(join(root, "src/lib/commands.json"), "utf8"));
 const commands = new Map(commandGroups.flatMap((g) => g.commands.map((c) => [c.id, c])));
 
+// The CUA notation's chords from every keymap written in it (CUA and the editors' keymaps, KBD-10).
 const bound = { cua: new Set(), mac: new Set(), emacs: new Set() };
-for (const c of commands.values()) for (const k of ["cua", "mac", "emacs"]) c.keys[k].forEach((x) => bound[k].add(x));
+for (const c of commands.values()) {
+  for (const [keymap, chords] of Object.entries(c.keys)) {
+    chords.forEach((x) => (keymap === "mac" || keymap === "emacs" ? bound[keymap] : bound.cua).add(x));
+  }
+}
 
 // Keys the window's controls handle themselves, not through a command: moving in a list or a form, the
 // find bar's next and previous match while it has focus, closing a popup, F10 opening the menu bar, and the

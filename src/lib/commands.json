@@ -17,6 +17,15 @@
             ],
             "emacs": [
               "M-x"
+            ],
+            "intellij": [
+              "Ctrl+K"
+            ],
+            "vscode": [
+              "F1"
+            ],
+            "sublime": [
+              "Ctrl+Alt+P"
             ]
           }
         },
@@ -33,6 +42,15 @@
             ],
             "emacs": [
               "C-x b"
+            ],
+            "intellij": [
+              "Ctrl+Shift+N"
+            ],
+            "vscode": [
+              "Ctrl+P"
+            ],
+            "sublime": [
+              "Ctrl+P"
             ]
           }
         },
@@ -43,7 +61,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -53,7 +74,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -63,7 +87,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -73,7 +100,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -83,7 +113,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -93,7 +126,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -103,7 +139,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -113,7 +152,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -125,7 +167,10 @@
             "mac": [],
             "emacs": [
               "C-v"
-            ]
+            ],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -137,7 +182,10 @@
             "mac": [],
             "emacs": [
               "C-n"
-            ]
+            ],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -149,7 +197,10 @@
             "mac": [],
             "emacs": [
               "M-v"
-            ]
+            ],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -161,7 +212,10 @@
             "mac": [],
             "emacs": [
               "C-p"
-            ]
+            ],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -177,6 +231,15 @@
             ],
             "emacs": [
               "C-x C-c"
+            ],
+            "intellij": [
+              "Ctrl+Q"
+            ],
+            "vscode": [
+              "Ctrl+Q"
+            ],
+            "sublime": [
+              "Ctrl+Q"
             ]
           }
         },
@@ -193,6 +256,15 @@
             ],
             "emacs": [
               "M-S-x"
+            ],
+            "intellij": [
+              "Ctrl+Shift+A"
+            ],
+            "vscode": [
+              "Ctrl+Shift+P"
+            ],
+            "sublime": [
+              "Ctrl+Shift+P"
             ]
           }
         },
@@ -209,6 +281,15 @@
             ],
             "emacs": [
               "C-c ,"
+            ],
+            "intellij": [
+              "Ctrl+Alt+S"
+            ],
+            "vscode": [
+              "Ctrl+,"
+            ],
+            "sublime": [
+              "Ctrl+,"
             ]
           }
         }
@@ -230,6 +311,15 @@
             ],
             "emacs": [
               "C-c S-n"
+            ],
+            "intellij": [
+              "Ctrl+Alt+Shift+INSERT"
+            ],
+            "vscode": [
+              "Ctrl+Shift+N"
+            ],
+            "sublime": [
+              "Ctrl+Shift+N"
             ]
           }
         },
@@ -246,6 +336,15 @@
             ],
             "emacs": [
               "C-x C-f"
+            ],
+            "intellij": [
+              "Ctrl+O"
+            ],
+            "vscode": [
+              "Ctrl+K Ctrl+O"
+            ],
+            "sublime": [
+              "Ctrl+O"
             ]
           }
         },
@@ -262,6 +361,15 @@
             ],
             "emacs": [
               "C-x C-v"
+            ],
+            "intellij": [
+              "Ctrl+Alt+Y"
+            ],
+            "vscode": [
+              "Ctrl+R"
+            ],
+            "sublime": [
+              "Ctrl+R"
             ]
           }
         },
@@ -278,6 +386,15 @@
             ],
             "emacs": [
               "C-x C-s"
+            ],
+            "intellij": [
+              "Ctrl+S"
+            ],
+            "vscode": [
+              "Ctrl+S"
+            ],
+            "sublime": [
+              "Ctrl+S"
             ]
           }
         }
@@ -300,6 +417,15 @@
             "emacs": [
               "C-s",
               "F3"
+            ],
+            "intellij": [
+              "Ctrl+F"
+            ],
+            "vscode": [
+              "Ctrl+F"
+            ],
+            "sublime": [
+              "Ctrl+F"
             ]
           }
         },
@@ -316,6 +442,15 @@
             ],
             "emacs": [
               "C-M-s"
+            ],
+            "intellij": [
+              "F3"
+            ],
+            "vscode": [
+              "F3"
+            ],
+            "sublime": [
+              "F3"
             ]
           }
         },
@@ -332,6 +467,15 @@
             ],
             "emacs": [
               "C-r"
+            ],
+            "intellij": [
+              "Shift+F3"
+            ],
+            "vscode": [
+              "Shift+F3"
+            ],
+            "sublime": [
+              "Shift+F3"
             ]
           }
         },
@@ -348,6 +492,15 @@
             ],
             "emacs": [
               "C-/"
+            ],
+            "intellij": [
+              "Ctrl+Alt+Z"
+            ],
+            "vscode": [
+              "Ctrl+Alt+Z"
+            ],
+            "sublime": [
+              "Ctrl+Alt+Z"
             ]
           }
         }
@@ -369,6 +522,65 @@
             ],
             "emacs": [
               "C-x d"
+            ],
+            "intellij": [
+              "Alt+1"
+            ],
+            "vscode": [
+              "Ctrl+Shift+E"
+            ],
+            "sublime": [
+              "Ctrl+0"
+            ]
+          }
+        },
+        {
+          "id": "view.nextArea",
+          "title": "Next area",
+          "description": "Moves the keys to the next area of the window: the sidebar, the request, the response.",
+          "keys": {
+            "cua": [
+              "F6"
+            ],
+            "mac": [
+              "F6"
+            ],
+            "emacs": [
+              "C-x o"
+            ],
+            "intellij": [
+              "Alt+F6"
+            ],
+            "vscode": [
+              "F6"
+            ],
+            "sublime": [
+              "F6"
+            ]
+          }
+        },
+        {
+          "id": "view.previousArea",
+          "title": "Previous area",
+          "description": "Moves the keys to the previous area of the window.",
+          "keys": {
+            "cua": [
+              "Shift+F6"
+            ],
+            "mac": [
+              "Shift+F6"
+            ],
+            "emacs": [
+              "C-x S-o"
+            ],
+            "intellij": [
+              "Alt+Shift+F6"
+            ],
+            "vscode": [
+              "Shift+F6"
+            ],
+            "sublime": [
+              "Shift+F6"
             ]
           }
         },
@@ -385,6 +597,15 @@
             ],
             "emacs": [
               "C-c C-0"
+            ],
+            "intellij": [
+              "Ctrl+0"
+            ],
+            "vscode": [
+              "Ctrl+Alt+0"
+            ],
+            "sublime": [
+              "Ctrl+K Ctrl+0"
             ]
           }
         },
@@ -401,6 +622,15 @@
             ],
             "emacs": [
               "C-x C-0"
+            ],
+            "intellij": [
+              "Ctrl+Alt+0"
+            ],
+            "vscode": [
+              "Ctrl+0"
+            ],
+            "sublime": [
+              "Ctrl+Alt+0"
             ]
           }
         },
@@ -417,6 +647,15 @@
             ],
             "emacs": [
               "C-c t"
+            ],
+            "intellij": [
+              "Ctrl+Alt+T"
+            ],
+            "vscode": [
+              "Ctrl+Alt+T"
+            ],
+            "sublime": [
+              "Ctrl+Alt+T"
             ]
           }
         },
@@ -427,7 +666,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -437,7 +679,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -447,7 +692,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -463,6 +711,15 @@
             ],
             "emacs": [
               "C-c b"
+            ],
+            "intellij": [
+              "Ctrl+Shift+F12"
+            ],
+            "vscode": [
+              "Ctrl+B"
+            ],
+            "sublime": [
+              "Ctrl+K Ctrl+B"
             ]
           }
         },
@@ -473,7 +730,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -489,6 +749,15 @@
             ],
             "emacs": [
               "C-x C-="
+            ],
+            "intellij": [
+              "Ctrl+Alt+="
+            ],
+            "vscode": [
+              "Ctrl+="
+            ],
+            "sublime": [
+              "Ctrl+Alt+="
             ]
           }
         },
@@ -505,6 +774,15 @@
             ],
             "emacs": [
               "C-c C-="
+            ],
+            "intellij": [
+              "Ctrl+="
+            ],
+            "vscode": [
+              "Ctrl+Alt+="
+            ],
+            "sublime": [
+              "Ctrl+="
             ]
           }
         },
@@ -521,6 +799,15 @@
             ],
             "emacs": [
               "C-x C--"
+            ],
+            "intellij": [
+              "Ctrl+Alt+-"
+            ],
+            "vscode": [
+              "Ctrl+-"
+            ],
+            "sublime": [
+              "Ctrl+Alt+-"
             ]
           }
         },
@@ -537,6 +824,15 @@
             ],
             "emacs": [
               "C-c C--"
+            ],
+            "intellij": [
+              "Ctrl+-"
+            ],
+            "vscode": [
+              "Ctrl+Alt+-"
+            ],
+            "sublime": [
+              "Ctrl+-"
             ]
           }
         }
@@ -559,6 +855,15 @@
             "emacs": [
               "C-g",
               "Esc"
+            ],
+            "intellij": [
+              "Esc"
+            ],
+            "vscode": [
+              "Esc"
+            ],
+            "sublime": [
+              "Esc"
             ]
           }
         },
@@ -569,7 +874,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -579,7 +887,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -589,7 +900,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -599,7 +913,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -609,7 +926,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -625,6 +945,15 @@
             ],
             "emacs": [
               "C-c k"
+            ],
+            "intellij": [
+              "Alt+DELETE"
+            ],
+            "vscode": [
+              "Ctrl+Shift+K"
+            ],
+            "sublime": [
+              "Ctrl+Shift+K"
             ]
           }
         },
@@ -641,6 +970,15 @@
             ],
             "emacs": [
               "C-c d"
+            ],
+            "intellij": [
+              "Ctrl+D"
+            ],
+            "vscode": [
+              "Shift+Alt+DOWN"
+            ],
+            "sublime": [
+              "Ctrl+Shift+D"
             ]
           }
         },
@@ -657,6 +995,15 @@
             ],
             "emacs": [
               "C-c l"
+            ],
+            "intellij": [
+              "Ctrl+L"
+            ],
+            "vscode": [
+              "Ctrl+L"
+            ],
+            "sublime": [
+              "Ctrl+L"
             ]
           }
         },
@@ -673,6 +1020,15 @@
             ],
             "emacs": [
               "C-c f"
+            ],
+            "intellij": [
+              "Ctrl+Alt+L"
+            ],
+            "vscode": [
+              "Shift+Alt+F"
+            ],
+            "sublime": [
+              "Ctrl+Shift+F"
             ]
           }
         },
@@ -689,6 +1045,15 @@
             ],
             "emacs": [
               "C-c i"
+            ],
+            "intellij": [
+              "Ctrl+Shift+I"
+            ],
+            "vscode": [
+              "Ctrl+Shift+I"
+            ],
+            "sublime": [
+              "Ctrl+Shift+I"
             ]
           }
         },
@@ -705,6 +1070,15 @@
             ],
             "emacs": [
               "M-S-Down"
+            ],
+            "intellij": [
+              "Ctrl+Shift+DOWN"
+            ],
+            "vscode": [
+              "Alt+DOWN"
+            ],
+            "sublime": [
+              "Ctrl+Shift+DOWN"
             ]
           }
         },
@@ -721,6 +1095,15 @@
             ],
             "emacs": [
               "M-S-Up"
+            ],
+            "intellij": [
+              "Ctrl+Shift+UP"
+            ],
+            "vscode": [
+              "Alt+UP"
+            ],
+            "sublime": [
+              "Ctrl+Shift+UP"
             ]
           }
         },
@@ -737,6 +1120,15 @@
             ],
             "emacs": [
               "C-c n"
+            ],
+            "intellij": [
+              "Alt+INSERT"
+            ],
+            "vscode": [
+              "Ctrl+N"
+            ],
+            "sublime": [
+              "Ctrl+N"
             ]
           }
         },
@@ -753,6 +1145,15 @@
             ],
             "emacs": [
               "C-c m"
+            ],
+            "intellij": [
+              "Ctrl+M"
+            ],
+            "vscode": [
+              "Ctrl+M"
+            ],
+            "sublime": [
+              "Ctrl+M"
             ]
           }
         },
@@ -769,6 +1170,15 @@
             ],
             "emacs": [
               "M-n"
+            ],
+            "intellij": [
+              "Alt+Down"
+            ],
+            "vscode": [
+              "Ctrl+Page Down"
+            ],
+            "sublime": [
+              "Alt+Down"
             ]
           }
         },
@@ -785,6 +1195,15 @@
             ],
             "emacs": [
               "M-p"
+            ],
+            "intellij": [
+              "Alt+Up"
+            ],
+            "vscode": [
+              "Ctrl+Page Up"
+            ],
+            "sublime": [
+              "Alt+Up"
             ]
           }
         },
@@ -801,6 +1220,15 @@
             ],
             "emacs": [
               "C-c Delete"
+            ],
+            "intellij": [
+              "Ctrl+Delete"
+            ],
+            "vscode": [
+              "Ctrl+Delete"
+            ],
+            "sublime": [
+              "Ctrl+Delete"
             ]
           }
         },
@@ -817,6 +1245,15 @@
             ],
             "emacs": [
               "C-c r"
+            ],
+            "intellij": [
+              "Shift+F6"
+            ],
+            "vscode": [
+              "F2"
+            ],
+            "sublime": [
+              "F2"
             ]
           }
         },
@@ -833,6 +1270,15 @@
             ],
             "emacs": [
               "C-c C-a"
+            ],
+            "intellij": [
+              "Ctrl+Shift+Enter"
+            ],
+            "vscode": [
+              "Ctrl+Shift+Enter"
+            ],
+            "sublime": [
+              "Ctrl+Shift+Enter"
             ]
           }
         },
@@ -843,7 +1289,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -859,6 +1308,16 @@
             ],
             "emacs": [
               "C-c C-c"
+            ],
+            "intellij": [
+              "Ctrl+Enter"
+            ],
+            "vscode": [
+              "Ctrl+ENTER",
+              "Ctrl+Alt+R"
+            ],
+            "sublime": [
+              "Ctrl+Enter"
             ]
           }
         },
@@ -875,6 +1334,15 @@
             ],
             "emacs": [
               "C-c 4"
+            ],
+            "intellij": [
+              "Ctrl+4"
+            ],
+            "vscode": [
+              "Ctrl+4"
+            ],
+            "sublime": [
+              "Ctrl+4"
             ]
           }
         },
@@ -891,6 +1359,15 @@
             ],
             "emacs": [
               "C-c 3"
+            ],
+            "intellij": [
+              "Ctrl+3"
+            ],
+            "vscode": [
+              "Ctrl+3"
+            ],
+            "sublime": [
+              "Ctrl+3"
             ]
           }
         },
@@ -907,6 +1384,15 @@
             ],
             "emacs": [
               "C-c 2"
+            ],
+            "intellij": [
+              "Ctrl+2"
+            ],
+            "vscode": [
+              "Ctrl+2"
+            ],
+            "sublime": [
+              "Ctrl+2"
             ]
           }
         },
@@ -923,6 +1409,15 @@
             ],
             "emacs": [
               "C-c 5"
+            ],
+            "intellij": [
+              "Ctrl+5"
+            ],
+            "vscode": [
+              "Ctrl+5"
+            ],
+            "sublime": [
+              "Ctrl+5"
             ]
           }
         },
@@ -939,6 +1434,15 @@
             ],
             "emacs": [
               "C-c 1"
+            ],
+            "intellij": [
+              "Ctrl+1"
+            ],
+            "vscode": [
+              "Ctrl+1"
+            ],
+            "sublime": [
+              "Ctrl+1"
             ]
           }
         },
@@ -955,6 +1459,15 @@
             ],
             "emacs": [
               "C-c 6"
+            ],
+            "intellij": [
+              "Ctrl+6"
+            ],
+            "vscode": [
+              "Ctrl+6"
+            ],
+            "sublime": [
+              "Ctrl+6"
             ]
           }
         },
@@ -971,6 +1484,15 @@
             ],
             "emacs": [
               "C-c 7"
+            ],
+            "intellij": [
+              "Ctrl+7"
+            ],
+            "vscode": [
+              "Ctrl+7"
+            ],
+            "sublime": [
+              "Ctrl+7"
             ]
           }
         },
@@ -987,6 +1509,15 @@
             ],
             "emacs": [
               "C-c Space"
+            ],
+            "intellij": [
+              "Ctrl+Space"
+            ],
+            "vscode": [
+              "Ctrl+Space"
+            ],
+            "sublime": [
+              "Ctrl+Space"
             ]
           }
         }
@@ -1009,6 +1540,15 @@
             "emacs": [
               "C-g",
               "Esc"
+            ],
+            "intellij": [
+              "Esc"
+            ],
+            "vscode": [
+              "Esc"
+            ],
+            "sublime": [
+              "Esc"
             ]
           }
         },
@@ -1025,6 +1565,15 @@
             ],
             "emacs": [
               "C-c w"
+            ],
+            "intellij": [
+              "Ctrl+Shift+C"
+            ],
+            "vscode": [
+              "Ctrl+Shift+C"
+            ],
+            "sublime": [
+              "Ctrl+Shift+C"
             ]
           }
         },
@@ -1041,6 +1590,15 @@
             ],
             "emacs": [
               "C-x C-w"
+            ],
+            "intellij": [
+              "Ctrl+Shift+S"
+            ],
+            "vscode": [
+              "Ctrl+Shift+S"
+            ],
+            "sublime": [
+              "Ctrl+Shift+S"
             ]
           }
         },
@@ -1057,6 +1615,15 @@
             ],
             "emacs": [
               "M-1"
+            ],
+            "intellij": [
+              "Ctrl+Alt+1"
+            ],
+            "vscode": [
+              "Alt+1"
+            ],
+            "sublime": [
+              "Alt+1"
             ]
           }
         },
@@ -1073,6 +1640,15 @@
             ],
             "emacs": [
               "M-2"
+            ],
+            "intellij": [
+              "Ctrl+Alt+2"
+            ],
+            "vscode": [
+              "Alt+2"
+            ],
+            "sublime": [
+              "Alt+2"
             ]
           }
         },
@@ -1089,6 +1665,15 @@
             ],
             "emacs": [
               "M-5"
+            ],
+            "intellij": [
+              "Ctrl+Alt+5"
+            ],
+            "vscode": [
+              "Alt+5"
+            ],
+            "sublime": [
+              "Alt+5"
             ]
           }
         },
@@ -1105,6 +1690,15 @@
             ],
             "emacs": [
               "M-4"
+            ],
+            "intellij": [
+              "Ctrl+Alt+4"
+            ],
+            "vscode": [
+              "Alt+4"
+            ],
+            "sublime": [
+              "Alt+4"
             ]
           }
         },
@@ -1121,6 +1715,15 @@
             ],
             "emacs": [
               "M-3"
+            ],
+            "intellij": [
+              "Ctrl+Alt+3"
+            ],
+            "vscode": [
+              "Alt+3"
+            ],
+            "sublime": [
+              "Alt+3"
             ]
           }
         }
@@ -1142,6 +1745,15 @@
             ],
             "emacs": [
               "C-c e"
+            ],
+            "intellij": [
+              "Ctrl+E"
+            ],
+            "vscode": [
+              "Ctrl+E"
+            ],
+            "sublime": [
+              "Ctrl+E"
             ]
           }
         },
@@ -1158,6 +1770,15 @@
             ],
             "emacs": [
               "C-c S-e"
+            ],
+            "intellij": [
+              "Ctrl+Shift+E"
+            ],
+            "vscode": [
+              "Ctrl+K Ctrl+E"
+            ],
+            "sublime": [
+              "Ctrl+Shift+E"
             ]
           }
         }
@@ -1173,7 +1794,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1189,6 +1813,15 @@
             ],
             "emacs": [
               "C-c h"
+            ],
+            "intellij": [
+              "Ctrl+H"
+            ],
+            "vscode": [
+              "Ctrl+H"
+            ],
+            "sublime": [
+              "Ctrl+H"
             ]
           }
         },
@@ -1199,7 +1832,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         }
       ]
@@ -1214,7 +1850,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1224,7 +1863,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1234,7 +1876,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1244,7 +1889,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1254,7 +1902,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1264,7 +1915,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1274,7 +1928,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1284,7 +1941,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1294,7 +1954,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1304,7 +1967,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1314,7 +1980,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1324,7 +1993,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1334,7 +2006,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1344,7 +2019,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         }
       ]
@@ -1361,7 +2039,10 @@
             "mac": [],
             "emacs": [
               "C-h C-a"
-            ]
+            ],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1371,7 +2052,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1381,7 +2065,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1391,7 +2078,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1403,7 +2093,10 @@
             "mac": [],
             "emacs": [
               "C-h l"
-            ]
+            ],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1413,7 +2106,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1423,7 +2119,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1439,6 +2138,15 @@
             ],
             "emacs": [
               "C-h b"
+            ],
+            "intellij": [
+              "F1"
+            ],
+            "vscode": [
+              "Ctrl+K Ctrl+S"
+            ],
+            "sublime": [
+              "F1"
             ]
           }
         },
@@ -1449,7 +2157,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1461,7 +2172,12 @@
             "mac": [],
             "emacs": [
               "C-h e"
-            ]
+            ],
+            "intellij": [],
+            "vscode": [
+              "Ctrl+Shift+U"
+            ],
+            "sublime": []
           }
         },
         {
@@ -1471,7 +2187,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1481,7 +2200,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1491,7 +2213,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1501,7 +2226,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1511,7 +2239,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         }
       ]
@@ -1526,7 +2257,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1536,7 +2270,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         }
       ]
@@ -1551,7 +2288,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1561,7 +2301,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1571,7 +2314,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1581,7 +2327,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         },
         {
@@ -1591,7 +2340,10 @@
           "keys": {
             "cua": [],
             "mac": [],
-            "emacs": []
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
           }
         }
       ]

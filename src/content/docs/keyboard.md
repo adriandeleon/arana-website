@@ -45,15 +45,27 @@ Help. `F10` or `Alt` opens it.
 
 ## Keymaps
 
-Arana ships two keymaps:
+Arana ships five keymaps, each with its macOS variant:
 
 - **CUA**, the default: `Ctrl+S` saves, `Ctrl+F` finds, `Ctrl+K` opens the palette. On macOS it uses `Cmd`
   where other systems use `Ctrl`.
 - **Emacs**: `C-x C-s` saves, `C-s` finds, `M-x` opens the palette. A chord with a space is a sequence: type
   `C-x`, and the status bar lists the keys that can follow it, with what each one runs.
+- **IntelliJ**: CUA with IntelliJ's keys where Arana has the same action: `Ctrl+Shift+A` lists the commands,
+  `Ctrl+Shift+N` goes to a request, `Shift+F6` renames, `Ctrl+Alt+S` opens Settings, `Alt+1` focuses the sidebar
+  (the response's tabs move to `Ctrl+Alt+1` … `Ctrl+Alt+5`).
+- **VS Code**: `F1` opens the palette, `Ctrl+Shift+E` focuses the sidebar, `Alt+Up` and `Alt+Down` move a
+  request, `Ctrl+K Ctrl+S` shows the keys; `Ctrl+=` zooms the window, and `Ctrl+Alt+=` the text.
+- **Sublime Text**: `Ctrl+Shift+P` lists the commands, `Ctrl+P` goes to a request, `Ctrl+K Ctrl+B` hides the
+  sidebar and `Ctrl+0` focuses it, `Ctrl+Shift+D` duplicates a request.
 
 `cmd:settings.keymap` or Settings → Keyboard switches between them. The [keybindings page](/keybindings) lists
-every command in both.
+every command in CUA and in Emacs.
+
+## Moving between areas
+
+`cmd:view.nextArea` and `cmd:view.previousArea` move the keys from the sidebar to the request, to the response
+and round.
 
 ## Your own keys
 
