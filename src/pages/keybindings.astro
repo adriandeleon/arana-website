@@ -46,7 +46,7 @@ const bound = commandGroups.reduce((n, g) => n + g.commands.filter((c) => c.keys
               {g.commands.map((c) => (
                 <tr id={c.id}>
                   <td class="title">
-                    {c.title}
+                    <a href={href(`/docs/commands/${c.id}/`)}>{c.title}</a>
                     <span class="desc">{c.description}</span>
                   </td>
                   <td class="keys">

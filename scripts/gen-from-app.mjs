@@ -73,10 +73,13 @@ const keymap = (name) =>
 const KEY_NAMES = {
   COMMA: ",", PERIOD: ".", SLASH: "/", BACK_SLASH: "\\", SEMICOLON: ";", QUOTE: "'", BACK_QUOTE: "`",
   EQUALS: "=", MINUS: "-", PLUS: "+", OPEN_BRACKET: "[", CLOSE_BRACKET: "]", ESCAPE: "Esc",
-  PAGE_UP: "Page Up", PAGE_DOWN: "Page Down",
+  PAGE_UP: "Page Up", PAGE_DOWN: "Page Down", BACK_SPACE: "Backspace",
 };
+// Any other key name in capitals (ENTER, DELETE, HOME) as the app shows it: Enter, Delete, Home.
 const pretty = (chord) =>
-  chord.replace(/\bDIGIT(\d)\b/g, "$1").replace(/\b[A-Z][A-Z_]+\b/g, (k) => KEY_NAMES[k] ?? k);
+  chord
+    .replace(/\bDIGIT(\d)\b/g, "$1")
+    .replace(/\b[A-Z][A-Z_]+\b/g, (k) => KEY_NAMES[k] ?? k[0] + k.slice(1).toLowerCase());
 const asList = (v) => (v == null ? [] : Array.isArray(v) ? v : [v]).map(pretty);
 const cua = keymap("cua");
 const mac = keymap("cua.mac");

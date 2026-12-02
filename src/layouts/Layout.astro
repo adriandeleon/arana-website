@@ -22,7 +22,8 @@ const {
 } = Astro.props;
 
 const base = import.meta.env.BASE_URL;
-const url = (p: string) => `${base}/${p}`.replace(/\/{2,}/g, "/");
+// href() puts a path under the base, and a docs path at this version's docs (DOCS-03).
+const url = (p: string) => href(p);
 
 // Absolute URLs for SEO/social tags. Every page this layout renders is emitted as a directory, so the
 // canonical always ends in a slash.

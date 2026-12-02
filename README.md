@@ -30,7 +30,15 @@ repository's Settings → Pages.
 ## Content
 
 The docs are Markdown in `src/content/docs/`, each with a `category` and an `order` in its frontmatter
-(Pauta DOCS-02); the sidebar follows. `introduction` is `/docs`.
+(Pauta DOCS-02); the sidebar follows. `introduction` is the version's landing page.
+
+**Versioned docs** (DOCS-03): every docs page lives under `/docs/v-<version>/` (for example
+`/docs/v-0.1.0/history/`), where `<version>` is the app's, from the generated `src/lib/version.ts`; each command has
+a page at `/docs/v-<version>/commands/<id>/`, which the app's palette opens with its help key (PAL-08). The app
+builds the same address from its own version without `-SNAPSHOT` (`AppInfo.DOCUMENTATION`). Pages and Markdown
+write plain `/docs/...` links and `href()` puts them at the version, so a bump regenerates one file; the unversioned
+`/docs/...` paths redirect there and stay out of the sitemap. Only the current version is built: an archive of
+older ones, as Editora's site keeps, waits for Arana's first release.
 
 - **Naming a command:** write `` `cmd:request.send` ``. The build writes out the command's title and its key
   from the app's own registry, so a page never quotes a stale chord, and an id that doesn't exist fails the

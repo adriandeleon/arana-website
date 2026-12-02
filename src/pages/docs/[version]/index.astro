@@ -1,0 +1,15 @@
+---
+import { getEntry } from "astro:content";
+import DocsLayout from "../../../layouts/DocsLayout.astro";
+import { version } from "../../../lib/version";
+
+// The docs landing: the introduction, at /docs/v-<version>/ (DOCS-03).
+export function getStaticPaths() {
+  return [{ params: { version: `v-${version}` } }];
+}
+
+const entry = await getEntry("docs", "introduction");
+if (!entry) throw new Error("src/content/docs/introduction.md is missing");
+---
+
+<DocsLayout entry={entry} />

@@ -2,8 +2,15 @@
 // registrations, its message catalog and its keymaps. Re-run that script; never edit the JSON by hand.
 import data from "./commands.json";
 
-/** A command's keys in each keymap Arana ships: CUA, its macOS variant, and Emacs. */
-export type Keys = { cua: string[]; mac: string[]; emacs: string[] };
+/** A command's keys in each keymap Arana ships: CUA, its macOS variant, Emacs, IntelliJ, VS Code and Sublime Text. */
+export type Keys = {
+  cua: string[];
+  mac: string[];
+  emacs: string[];
+  intellij: string[];
+  vscode: string[];
+  sublime: string[];
+};
 export type Cmd = { id: string; title: string; description: string; keys: Keys };
 export type CmdGroup = { title: string; commands: Cmd[] };
 

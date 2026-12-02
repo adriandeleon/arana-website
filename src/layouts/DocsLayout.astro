@@ -7,7 +7,7 @@ interface Props {
   entry: CollectionEntry<"docs">;
 }
 const { entry } = Astro.props;
-const base = href("/docs");
+const base = href("/docs"); // this version's docs (DOCS-03)
 
 // Build the ordered sidebar: categories in a fixed order, docs by `order`.
 const CATEGORY_ORDER = ["Getting started", "Requests", "Running", "Customization", "Reference", "Help"];

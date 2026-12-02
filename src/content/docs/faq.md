@@ -36,7 +36,7 @@ file can come from anyone, so Arana asks once, or for the whole folder when you 
 
 ### Can I use Emacs keys, or my own?
 
-Yes: Settings → Keyboard switches to the Emacs keymap and changes any command's key. See
+Yes: Settings → Keyboard picks the Emacs, IntelliJ, VS Code or Sublime Text keymap and changes any command's key. See
 [Keyboard and keymaps](/docs/keyboard).
 
 ### Does Arana collect anything?

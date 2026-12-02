@@ -105,8 +105,11 @@ function rehypeBaseLinks() {
 }
 
 //
-// The docs are not versioned yet (DOCS-03): Arana's Help links open /docs/ and /docs/pauta/. When a
-// release deep-links into a version, port Editora's /docs/v-<version>/ routes and archive.
+// The docs are versioned (DOCS-03): pages live under /docs/v-<version>/ (src/lib/site.ts docsBase, from the
+// generated version.ts), and href() puts every /docs path there, so Markdown and templates write plain /docs
+// links and a version bump regenerates one file. The unversioned /docs/... paths redirect to the version
+// (src/pages/docs/index.astro, [...slug].astro). Only the current version is built; an archive of older
+// versions, as Editora's site keeps, waits for Arana's first release.
 export default defineConfig({
   site,
   base,
@@ -115,5 +118,9 @@ export default defineConfig({
   },
   // pagefind() runs the Pagefind indexer inside `astro build` (so it works however CI invokes the
   // build) and serves the index in `astro dev`.
-  integrations: [sitemap(), pagefind()],
+  // The sitemap lists the pages, not the redirects from the unversioned /docs/... paths (DOCS-03).
+  integrations: [
+    sitemap({ filter: (page) => !/\/docs\/(?!v-)/.test(new URL(page).pathname) }),
+    pagefind(),
+  ],
 });

@@ -1,0 +1,16 @@
+---
+import { getCollection } from "astro:content";
+import DocsLayout from "../../../layouts/DocsLayout.astro";
+import { version } from "../../../lib/version";
+
+// Every docs page but the introduction, which is the version's landing, at /docs/v-<version>/<slug>/ (DOCS-03).
+export async function getStaticPaths() {
+  return (await getCollection("docs"))
+    .filter((entry) => entry.id !== "introduction")
+    .map((entry) => ({ params: { version: `v-${version}`, slug: entry.id }, props: { entry } }));
+}
+
+const { entry } = Astro.props;
+---
+
+<DocsLayout entry={entry} />

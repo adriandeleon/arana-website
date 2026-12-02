@@ -1,15 +1,15 @@
 ---
 import { getCollection } from "astro:content";
-import DocsLayout from "../../layouts/DocsLayout.astro";
+import { commandGroups } from "../../lib/commands";
+import { href } from "../../lib/site";
 
-// Every docs page but the introduction, which is /docs itself.
+// DOCS-03: every unversioned docs path, /docs/<slug>/ and /docs/commands/<id>/, goes to this version's page.
 export async function getStaticPaths() {
-  return (await getCollection("docs"))
-    .filter((entry) => entry.id !== "introduction")
-    .map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+  const pages = (await getCollection("docs")).filter((e) => e.id !== "introduction").map((e) => e.id);
+  const commands = commandGroups.flatMap((g) => g.commands.map((c) => `commands/${c.id}`));
+  return [...pages, ...commands].map((slug) => ({ params: { slug } }));
 }
 
-const { entry } = Astro.props;
+const { slug } = Astro.params;
+return Astro.redirect(href(`/docs/${slug}/`));
 ---
-
-<DocsLayout entry={entry} />

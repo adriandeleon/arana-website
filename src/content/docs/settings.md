@@ -13,7 +13,7 @@ saved at once: there is no OK button. Every setting is also a command in the pal
 
 | Page | What it sets |
 |---|---|
-| Appearance | the theme (follow the system, light or dark), the language, the zoom, the code font size, line wrap and line numbers in the response, the status bar, and menus in the title bar |
+| Appearance | the theme (follow the system, light, dark or high contrast), the language, the zoom, the code font size, line wrap and line numbers in the response, the status bar, and menus in the title bar |
 | Requests & scripts | where Node.js is (Browse, or Detect on your `PATH`) and how long a script may run |
 | History | sharing the response history with Editora, where it is kept, and clearing the open file's |
 | Trusted folders | the folders whose secrets and scripts are used without asking; `Delete` removes one |
@@ -40,6 +40,11 @@ it takes effect the next time Arana starts. Dates and numbers keep your system's
 scripts and the response: the code font size, from 9 to 24 pixels.
 `cmd:view.uiZoomIn`, `cmd:view.uiZoomOut` and `cmd:view.uiZoomReset` zoom the whole window, menus included,
 from 80% to 200%. `cmd:view.theme` switches between light and dark.
+
+High contrast is white text on black, every color at 7:1 or more. Choose it in Appearance → Theme; while
+Windows' own high-contrast mode is on, Arana uses it whatever you chose, and goes back when the mode ends.
+
+Every on/off setting is a switch the keyboard works: `Tab` reaches it and `Space` or `Enter` flips it.
 
 ## Backup
 

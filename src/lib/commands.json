@@ -313,7 +313,7 @@
               "C-c S-n"
             ],
             "intellij": [
-              "Ctrl+Alt+Shift+INSERT"
+              "Ctrl+Alt+Shift+Insert"
             ],
             "vscode": [
               "Ctrl+Shift+N"
@@ -947,7 +947,7 @@
               "C-c k"
             ],
             "intellij": [
-              "Alt+DELETE"
+              "Alt+Delete"
             ],
             "vscode": [
               "Ctrl+Shift+K"
@@ -975,7 +975,7 @@
               "Ctrl+D"
             ],
             "vscode": [
-              "Shift+Alt+DOWN"
+              "Shift+Alt+Down"
             ],
             "sublime": [
               "Ctrl+Shift+D"
@@ -1072,13 +1072,13 @@
               "M-S-Down"
             ],
             "intellij": [
-              "Ctrl+Shift+DOWN"
+              "Ctrl+Shift+Down"
             ],
             "vscode": [
-              "Alt+DOWN"
+              "Alt+Down"
             ],
             "sublime": [
-              "Ctrl+Shift+DOWN"
+              "Ctrl+Shift+Down"
             ]
           }
         },
@@ -1097,13 +1097,13 @@
               "M-S-Up"
             ],
             "intellij": [
-              "Ctrl+Shift+UP"
+              "Ctrl+Shift+Up"
             ],
             "vscode": [
-              "Alt+UP"
+              "Alt+Up"
             ],
             "sublime": [
-              "Ctrl+Shift+UP"
+              "Ctrl+Shift+Up"
             ]
           }
         },
@@ -1122,7 +1122,7 @@
               "C-c n"
             ],
             "intellij": [
-              "Alt+INSERT"
+              "Alt+Insert"
             ],
             "vscode": [
               "Ctrl+N"
@@ -1313,7 +1313,7 @@
               "Ctrl+Enter"
             ],
             "vscode": [
-              "Ctrl+ENTER",
+              "Ctrl+Enter",
               "Ctrl+Alt+R"
             ],
             "sublime": [

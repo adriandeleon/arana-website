@@ -1,0 +1,118 @@
+---
+import Layout from "../../../../layouts/Layout.astro";
+import { commandGroups, type Cmd } from "../../../../lib/commands";
+import { href } from "../../../../lib/site";
+import { version } from "../../../../lib/version";
+
+// One page per command for this version (PAL-08): the palette's help key opens the selected command's page here,
+// /docs/v-<version>/commands/<id>/, from the app's own version (DOCS-03). Generated from the app's registry, so it
+// can't drift.
+export function getStaticPaths() {
+  return commandGroups.flatMap((g) =>
+    g.commands.map((c) => ({ params: { version: `v-${version}`, id: c.id }, props: { command: c, group: g.title } })),
+  );
+}
+
+interface Props {
+  command: Cmd;
+  group: string;
+}
+const { command: c, group } = Astro.props;
+const keymaps: [string, string[]][] = [
+  ["CUA", c.keys.cua],
+  ["macOS", c.keys.mac],
+  ["Emacs", c.keys.emacs],
+  ["IntelliJ", c.keys.intellij],
+  ["VS Code", c.keys.vscode],
+  ["Sublime Text", c.keys.sublime],
+];
+---
+
+<Layout title={`${c.title} — Arana commands`} description={c.description}>
+  <main class="page" data-pagefind-body data-pagefind-meta="kind:Command">
+    <p class="crumb"><a href={href("/keybindings")}>Keybindings</a> · {group}</p>
+    <h1>{c.title}</h1>
+    <p class="lead">{c.description}</p>
+    <table>
+      <thead>
+        <tr><th>Keymap</th><th>Keys</th></tr>
+      </thead>
+      <tbody>
+        {
+          keymaps.map(([name, keys]) => (
+            <tr>
+              <td>{name}</td>
+              <td>
+                {keys.length === 0 ? (
+                  <span class="none">none: the command palette runs it</span>
+                ) : (
+                  keys.map((k, i) => (
+                    <>
+                      {i > 0 && <span class="or">or</span>}
+                      <kbd>{k}</kbd>
+                    </>
+                  ))
+                )}
+              </td>
+            </tr>
+          ))
+        }
+      </tbody>
+    </table>
+    <p class="note">
+      Its id is <code>{c.id}</code>. Every command is in the command palette (<kbd data-mac="Cmd+K">Ctrl+K</kbd>), and
+      Settings → Keyboard changes its key: see <a href={href("/docs/keyboard")}>Keyboard and keymaps</a>.
+    </p>
+  </main>
+</Layout>
+
+<style>
+  .page {
+    max-width: 48rem;
+    margin: 0 auto;
+    padding: 3rem 1.25rem 2rem;
+  }
+  .crumb {
+    color: var(--faint);
+    font-size: 0.85rem;
+    margin: 0 0 0.5rem;
+  }
+  h1 {
+    font-size: 2.2rem;
+    margin: 0 0 0.5rem;
+    letter-spacing: -0.02em;
+  }
+  .lead {
+    color: var(--muted);
+    font-size: 1.05rem;
+    margin: 0 0 1.5rem;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.93rem;
+    margin: 0 0 1.5rem;
+  }
+  th {
+    text-align: left;
+    color: var(--faint);
+    font-weight: 600;
+    padding: 0.4rem 0.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+  td {
+    padding: 0.45rem 0.5rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .or,
+  .none {
+    color: var(--faint);
+    margin: 0 0.35rem;
+  }
+  .none {
+    margin: 0;
+  }
+  .note {
+    color: var(--muted);
+  }
+</style>
