@@ -41,6 +41,10 @@ scripts and the response: the code font size, from 9 to 24 pixels.
 `cmd:view.uiZoomIn`, `cmd:view.uiZoomOut` and `cmd:view.uiZoomReset` zoom the whole window, menus included,
 from 80% to 200%. `cmd:view.theme` switches between light and dark.
 
+The light and dark themes are Caret & Ink, the ones Editora wears, with a teal accent. Green, amber and red
+mean only success, warning and failure; method badges are in the accent (GET) or violet (the methods that
+change data).
+
 High contrast is white text on black, every color at 7:1 or more. Choose it in Appearance → Theme; while
 Windows' own high-contrast mode is on, Arana uses it whatever you chose, and goes back when the mode ends.
 
