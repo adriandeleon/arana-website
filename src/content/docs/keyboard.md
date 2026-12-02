@@ -14,7 +14,11 @@ pane shows the main ones, and `cmd:help.shortcuts` lists them all.
 
 `cmd:palette.show` opens one list of everything: commands, the requests in the folder, and the environments.
 Type a few letters of any of them; `Enter` runs the selected row. A command that can't run right now is listed
-greyed, and the line under the list says why. Narrower palettes:
+greyed, and the line under the list says why.
+
+![The palette: the folder's requests, then the commands with their keys](/screenshots/palette.png)
+
+Narrower palettes:
 
 - `cmd:palette.commands`: commands only;
 - `cmd:palette.requests`: go to a request;

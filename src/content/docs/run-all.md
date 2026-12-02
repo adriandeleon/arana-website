@@ -10,11 +10,11 @@ from the command line: one cookie jar for the file, so a login carries over, and
 responses before it (`{{login.response.body.$.token}}`). Each request's checks and handlers run after its
 response.
 
-![Run All in progress](/screenshots/run-all.png)
-
 While it runs, the response pane shows which request it is on; `cmd:request.cancel` stops it. Then the pane
 lists every request with its status, its tests and its time, and the title says how many passed. A request
 fails when it gets no response or one of its tests fails.
+
+![Run All's results: every request with its status, its tests and its time](/screenshots/run-all.png)
 
 `Enter` on a row shows that request's response; `cmd:response.backToRunAll` returns to the list.
 
