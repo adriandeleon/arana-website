@@ -120,17 +120,19 @@ const isActive = (href: string) => {
     />
     <script is:inline>
       // Apply the chosen theme before paint to avoid a flash of the default.
-      // Precedence: saved choice → OS light/dark → Primer Light, Arana's own default.
+      // Precedence: saved choice → OS light/dark → Caret & Ink Light, Arana's own default. A choice saved
+      // when the site wore Primer (primer-light, primer-dark) carries over to the same side.
       (function () {
         try {
           var t = localStorage.getItem("arana-theme");
+          if (t) t = t.replace(/^primer-/, "editora-");
           if (!t) {
             var dark =
               window.matchMedia &&
               window.matchMedia("(prefers-color-scheme: dark)").matches;
-            t = dark ? "primer-dark" : "primer-light";
+            t = dark ? "editora-dark" : "editora-light";
           }
-          if (t && t !== "primer-light")
+          if (t && t !== "editora-light")
             document.documentElement.dataset.theme = t;
         } catch (e) {}
       })();
@@ -180,8 +182,8 @@ const isActive = (href: string) => {
           <label class="theme-picker" title="Theme">
             <span class="sr-only">Theme</span>
             <select id="theme-select" aria-label="Theme">
-              <option value="primer-light">Light</option>
-              <option value="primer-dark">Dark</option>
+              <option value="editora-light">Light</option>
+              <option value="editora-dark">Dark</option>
             </select>
           </label>
         </nav>
@@ -193,11 +195,11 @@ const isActive = (href: string) => {
       (function () {
         var sel = document.getElementById("theme-select");
         if (!sel) return;
-        var current = document.documentElement.dataset.theme || "primer-light";
+        var current = document.documentElement.dataset.theme || "editora-light";
         sel.value = current;
         sel.addEventListener("change", function () {
           var t = sel.value;
-          if (t === "primer-light") delete document.documentElement.dataset.theme;
+          if (t === "editora-light") delete document.documentElement.dataset.theme;
           else document.documentElement.dataset.theme = t;
           try {
             localStorage.setItem("arana-theme", t);
@@ -251,25 +253,25 @@ const isActive = (href: string) => {
 
 <style is:global>
   :root {
-    /* Palette mirrors Arana's default theme, AtlantaFX's Primer Light, which follows GitHub's Primer.
-       The names are the ones Editora's site uses (--bg, --accent, …), so its components port without
-       renaming; --done, --warn and --error are the app's success, attention and danger colours, and
-       --up the purple of PATCH and JSON booleans. */
+    /* Palette mirrors Arana's default theme, Caret & Ink Light (the app's editora-light.css, the family's
+       theme, shared with Editora). The names are the ones Editora's site uses (--bg, --accent, …), so its
+       components port without renaming; --done, --warn and --error are the app's success, warning and danger
+       colours, and --up the violet of the methods that change data and of JSON literals (-arana-purple). */
     --bg: #ffffff; /* -color-bg-default */
-    --bg-soft: #f6f8fa; /* -color-bg-subtle */
-    --bg-inset: #eff2f5; /* -color-bg-inset */
-    --border: #d0d7de; /* -color-border-default */
-    --border-soft: #d8dee4; /* -color-border-muted */
-    --text: #1f2328; /* -color-fg-default */
-    --muted: #59636e; /* -color-fg-muted */
-    --faint: #6e7781; /* -color-fg-subtle */
-    --accent: #0969da; /* -color-accent-fg */
-    --accent-soft: rgba(9, 105, 218, 0.1);
+    --bg-soft: #f4f5f9; /* -color-bg-subtle */
+    --bg-inset: #eceef5; /* -color-bg-inset */
+    --border: #c6cad8; /* -color-border-default */
+    --border-soft: #dde0ea; /* -color-border-muted */
+    --text: #1b1e2a; /* -color-fg-default */
+    --muted: #575d6e; /* -color-fg-muted */
+    --faint: #6e7486; /* -color-base-4: the theme's -color-fg-subtle is 3.2:1, too faint for text */
+    --accent: #0d786b; /* -color-accent-fg */
+    --accent-soft: rgba(14, 133, 119, 0.12); /* -color-accent-emphasis, faded */
     --on-accent: #ffffff; /* -color-fg-emphasis */
-    --warn: #9a6700; /* -color-warning-fg */
-    --done: #1a7f37; /* -color-success-fg */
-    --error: #cf222e; /* -color-danger-fg */
-    --up: #8250df; /* -color-done-fg */
+    --warn: #8d6309; /* -color-warning-fg */
+    --done: #2c784c; /* -color-success-fg */
+    --error: #c03434; /* -color-danger-fg */
+    --up: #6538c2; /* -arana-purple on a light ground */
 
     --radius: 12px;
     --maxw: 980px;
@@ -280,24 +282,24 @@ const isActive = (href: string) => {
       Helvetica, Arial, sans-serif;
   }
 
-  /* Primer Dark, the app's dark theme. */
-  [data-theme="primer-dark"] {
+  /* Caret & Ink Dark, the app's dark theme (editora-dark.css). */
+  [data-theme="editora-dark"] {
     color-scheme: dark;
-    --bg: #0d1117;
-    --bg-soft: #161b22;
-    --bg-inset: #010409;
-    --border: #30363d;
-    --border-soft: #21262d;
-    --text: #e6edf3;
-    --muted: #8d96a0;
-    --faint: #7d8590;
-    --accent: #4493f8;
-    --accent-soft: rgba(68, 147, 248, 0.15);
-    --on-accent: #ffffff;
-    --warn: #d29922;
-    --done: #3fb950;
-    --error: #f85149;
-    --up: #a371f7;
+    --bg: #1b1e2a;
+    --bg-soft: #232736;
+    --bg-inset: #12141d;
+    --border: #3a3f54;
+    --border-soft: #2a2e3f;
+    --text: #e8eaf3;
+    --muted: #9ba1b5;
+    --faint: #878da3; /* lightened from -color-fg-subtle (3.5:1) to 4.5:1 on --bg-soft */
+    --accent: #43dec5;
+    --accent-soft: rgba(67, 222, 197, 0.15);
+    --on-accent: #062720;
+    --warn: #e3a93c;
+    --done: #5bc98a;
+    --error: #ee7a6e;
+    --up: #bfa3f4; /* -arana-purple's ladder at this ground */
   }
 
   * {
@@ -401,10 +403,10 @@ const isActive = (href: string) => {
     box-shadow: 0 8px 28px rgba(0, 0, 0, 0.12);
   }
   .shot-dark,
-  [data-theme="primer-dark"] .shot-light {
+  [data-theme="editora-dark"] .shot-light {
     display: none !important;
   }
-  [data-theme="primer-dark"] .shot-dark {
+  [data-theme="editora-dark"] .shot-dark {
     display: block !important;
   }
 

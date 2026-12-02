@@ -5,7 +5,7 @@
 //
 // - favicon.png, apple-touch-icon.png and icon-512.png, from the icon;
 // - a social card per key page (public/og/<slug>.png, and og-image.png as the shared one), drawn
-//   as SVG in Primer Dark and rasterised, as Editora's site does; a page opts in with
+//   as SVG in Caret & Ink Dark and rasterised, as Editora's site does; a page opts in with
 //   <Layout ogImage="og/<slug>.png">;
 // - a WebP beside every PNG screenshot, which the pages offer first.
 //
@@ -40,7 +40,7 @@ for (const [name, size] of [["favicon.png", 64], ["apple-touch-icon.png", 180], 
 
 // --- social cards ---
 // Primer Dark, Arana's dark theme.
-const C = { bg: "#0d1117", panel: "#161b22", border: "#30363d", text: "#e6edf3", accent: "#4493f8", faint: "#7d8590" };
+const C = { bg: "#1b1e2a", panel: "#232736", border: "#3a3f54", text: "#e8eaf3", accent: "#43dec5", faint: "#878da3" };
 
 const cards = [
   { slug: "default", kicker: "HTTP client", title: "Your .http files, from the keyboard", out: "og-image.png" },

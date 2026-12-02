@@ -7,7 +7,7 @@ HTTP client for `.http` files, compatible with Editora. Live at
 Built with [Astro](https://astro.build) and deployed to GitHub Pages by `.github/workflows/pages.yml` on every
 push to `master`. The stack and the layout are [Torrenta's site](https://github.com/adriandeleon/torrenta-website)'s
 (itself [Editora's](https://github.com/adriandeleon/editora-website), ported): the Pagefind search, the docs
-layout, the page index; Arana's own home page, docs and palettes (Primer Light and Dark, the app's themes).
+layout, the page index; Arana's own home page, docs and palettes (Caret & Ink Light and Dark, the app's themes).
 
 Arana is built with the help of AI coding tools.
 
