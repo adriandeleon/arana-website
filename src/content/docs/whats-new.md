@@ -86,6 +86,7 @@ Every change to Arana, as its changelog records it. Arana has had no release yet
 - **Update check.** Once a day, a few seconds after it starts, Arana asks GitHub for the latest release and
   says in the status bar and in About when a newer one is out. Help → Check for Updates asks now, and
   Settings → Updates turns the automatic check off. Arana never downloads or installs anything itself.
+- **About and Settings in the macOS application menu,** where every Mac app keeps them, Settings with its key.
 - **A website with the user documentation**, [adriandeleon.github.io/arana-website](https://adriandeleon.github.io/arana-website/):
   getting started, a page per feature area, every command and key, Settings, an FAQ and the Pauta conformance.
   Help → Documentation opens it, and Help → Homepage the site itself.
@@ -137,6 +138,9 @@ Every change to Arana, as its changelog records it. Arana has had no release yet
 
 #### Fixed
 
+- **A row you select shows its text at once.** In the sidebar, the command palette, history, Run All, the
+  message log and Settings, a newly selected row could show its highlight with no text for about half a
+  second, and screenshots taken at that moment showed it empty.
 - Opening a file or folder from a chooser, and quitting, are now covered by tests that drive the real
   window; the build fails below 90% of lines and methods covered.
 - **Large `.http` files no longer make typing or sending stutter.** An edit lays out only the requests it

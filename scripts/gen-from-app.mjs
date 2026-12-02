@@ -138,7 +138,7 @@ order: 90
 
 <!-- ${header("pauta.json and pom.xml")} -->
 
-Arana works toward [Pauta ${pautaVersion}](https://pauta-project.dev/${pautaVersion}/), the adl desktop apps
+Arana ${conformance === "Partial" ? "works toward" : "is built to"} [Pauta ${pautaVersion}](https://pauta-project.dev/${pautaVersion}/), the adl desktop apps
 guidelines. Its conformance is **${conformance}**: ${meaning} The app shows the same list in Help › Pauta
 Conformance, and copies it from there as text.
 
