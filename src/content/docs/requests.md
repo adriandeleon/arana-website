@@ -17,7 +17,7 @@ form doesn't show stay exactly as they were.
 |---|---|---|
 | Params | `cmd:request.tab.params` | the query string of the request line, one row per parameter |
 | Headers | `cmd:request.tab.headers` | the header lines, one row per header |
-| Body | `cmd:request.tab.body` | the body, as written; `cmd:request.formatJson` formats JSON |
+| Body | `cmd:request.tab.body` | the body, as written; `cmd:request.formatJson` formats JSON. For a GraphQL request it is called Query: see [GraphQL](#graphql) |
 | Auth | `cmd:request.tab.auth` | the `Authorization` header: a bearer token, Basic or Digest, or a value of your own |
 | Options | `cmd:request.tab.options` | the `# @` lines above the request: redirects, the cookie jar, history, encoding, timeouts and the request's name |
 | Scripts | `cmd:request.tab.scripts` | what runs before the request (checks, captures, variables, pre-request scripts) and after the response (handlers and response files) |
@@ -40,6 +40,39 @@ a row off without deleting it, and `cmd:request.removeRow` removes it (`cmd:edit
 
 The body can also be a file: `< ./payload.json` sends it as it is, `<@ ./template.json` with its
 `{{variables}}` filled in. `cmd:request.bodyFromFile` picks one, and the Content-Type list sets the header.
+
+## GraphQL
+
+GRAPHQL is in the method list, after the HTTP methods, and is a command too (`cmd:method.GRAPHQL`). A
+GraphQL request has a purple **GQL** badge in the sidebar, the palette and the method list, and its Body tab
+is called **Query**: the query on top, a **Variables (JSON)** editor below it, and a divider between them
+that you can drag. `cmd:request.formatJson` lays out the variables, and `cmd:find.show` searches whichever
+of the two you are in. A query is written in the request, so `cmd:request.bodyFromFile` is not available
+for one.
+
+In the file, a GraphQL request keeps the JetBrains form that Editora reads: `GRAPHQL` and the URL, the
+headers, a blank line, the query, then, if there are any, a blank line and the variables as a JSON object.
+
+```http
+### Find a user
+GRAPHQL https://api.example.com/graphql
+Authorization: Bearer {{token}}
+
+query User($id: ID!) {
+  user(id: $id) { name email }
+}
+
+{
+  "id": "{{userId}}"
+}
+```
+
+Arana sends it as a `POST` to the URL with a JSON body, `{"query": …, "variables": …}`, and
+`Content-Type: application/json` unless the request sets a `Content-Type` of its own. `{{variables}}` work in
+both the query and the variables.
+
+Queries and mutations are sent. A `subscription` needs a WebSocket, so Arana doesn't send it, and it doesn't
+send a request whose query is empty either.
 
 ## Adding and arranging requests
 
