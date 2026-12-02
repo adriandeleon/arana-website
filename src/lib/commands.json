@@ -57,6 +57,16 @@
           }
         },
         {
+          "id": "method.GRAPHQL",
+          "title": "Method: GRAPHQL",
+          "description": "Makes the open request a GraphQL query, sent as a JSON POST.",
+          "keys": {
+            "cua": [],
+            "mac": [],
+            "emacs": []
+          }
+        },
+        {
           "id": "method.HEAD",
           "title": "Method: HEAD",
           "description": "Makes the open request a HEAD.",
@@ -557,7 +567,7 @@
         {
           "id": "request.formatJson",
           "title": "Format JSON body",
-          "description": "Lays out the request's JSON body with indentation.",
+          "description": "Lays out the request's JSON body, or a GraphQL request's variables, with indentation.",
           "keys": {
             "cua": [
               "Ctrl+Shift+F"
