@@ -1,0 +1,182 @@
+---
+import { href } from "../lib/site";
+import Layout from "../layouts/Layout.astro";
+import { commandGroups } from "../lib/commands";
+
+// Every command Arana registers, grouped as the palette groups them, with its keys in each keymap the app
+// ships. Generated from the app's registry, catalog and keymaps (scripts/gen-from-app.mjs), so it cannot
+// drift from the app.
+const total = commandGroups.reduce((n, g) => n + g.commands.length, 0);
+const bound = commandGroups.reduce((n, g) => n + g.commands.filter((c) => c.keys.cua.length).length, 0);
+---
+
+<Layout
+  title="Keybindings — Arana"
+  description="Every Arana command with its keys in the CUA keymap, its macOS variant and the Emacs keymap: requests, responses, environments, history, the palette, the window and Settings."
+  ogImage="og/keybindings.png"
+>
+  <main class="page" data-pagefind-body data-pagefind-meta="kind:Reference">
+    <h1>Keybindings</h1>
+    <p class="lead">
+      All {total} commands, {bound} of them with a key in the default keymap. Every one is in the
+      <strong>command palette</strong> (<kbd data-mac="Cmd+K">Ctrl+K</kbd>), greyed with the reason when it
+      can't run right now. These are the defaults: <strong>Settings → Keyboard</strong> picks the CUA or the
+      Emacs keymap and changes any command's key.
+    </p>
+
+    <div class="legend">
+      <span>On macOS this page shows the Mac keys (<kbd>Cmd</kbd> for <kbd>Ctrl</kbd>)</span>
+      <span>In the Emacs keymap <kbd>C-</kbd> is Control, <kbd>M-</kbd> is Alt or Option, <kbd>S-</kbd> is Shift</span>
+      <span>A chord with a space is a sequence: <kbd>C-x C-s</kbd> is <kbd>C-x</kbd>, then <kbd>C-s</kbd></span>
+    </div>
+
+    {
+      commandGroups.map((g) => (
+        <section class="group">
+          <h2>{g.title}</h2>
+          <table>
+            <thead>
+              <tr>
+                <th>Command</th>
+                <th class="keys">CUA</th>
+                <th class="keys">Emacs</th>
+              </tr>
+            </thead>
+            <tbody>
+              {g.commands.map((c) => (
+                <tr id={c.id}>
+                  <td class="title">
+                    {c.title}
+                    <span class="desc">{c.description}</span>
+                  </td>
+                  <td class="keys">
+                    {c.keys.cua.length === 0 ? (
+                      <span class="none">palette</span>
+                    ) : (
+                      c.keys.cua.map((k, i) => (
+                        <>
+                          {i > 0 && <span class="or">or</span>}
+                          <kbd data-mac={c.keys.mac[i] ?? k}>{k}</kbd>
+                        </>
+                      ))
+                    )}
+                  </td>
+                  <td class="keys">
+                    {c.keys.emacs.length === 0 ? (
+                      <span class="none">M-x</span>
+                    ) : (
+                      c.keys.emacs.map((k, i) => (
+                        <>
+                          {i > 0 && <span class="or">or</span>}
+                          <kbd>{k}</kbd>
+                        </>
+                      ))
+                    )}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      ))
+    }
+
+    <p class="note">
+      Inside a list or a field the usual keys work as they always do: arrows move, <kbd>Enter</kbd> opens,
+      <kbd>Esc</kbd> closes a popup or the find bar. See <a href={href("/docs/keyboard")}>Keyboard and keymaps</a>
+      for how to change a key.
+    </p>
+  </main>
+</Layout>
+
+<style>
+  .page {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 3rem 1.25rem 2rem;
+  }
+  h1 {
+    font-size: 2.4rem;
+    margin: 0 0 0.5rem;
+    letter-spacing: -0.02em;
+  }
+  .lead {
+    color: var(--muted);
+    font-size: 1.05rem;
+    margin: 0 0 1.5rem;
+    max-width: 48rem;
+  }
+  .lead strong {
+    color: var(--text);
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    color: var(--faint);
+    font-size: 0.85rem;
+    margin: 0 0 2rem;
+  }
+  .group {
+    break-inside: avoid;
+    margin: 0 0 2rem;
+  }
+  .group h2 {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--faint);
+    margin: 0 0 0.4rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--border);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.93rem;
+  }
+  th {
+    text-align: left;
+    color: var(--faint);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.3rem 0;
+  }
+  td {
+    padding: 0.42rem 0;
+    border-bottom: 1px solid var(--border-soft);
+    vertical-align: top;
+  }
+  tr:target td {
+    background: var(--accent-soft);
+  }
+  .title {
+    color: var(--text);
+    padding-right: 1rem;
+  }
+  .keys {
+    text-align: right;
+    white-space: nowrap;
+    padding-left: 1rem;
+    width: 10rem;
+  }
+  .desc {
+    display: block;
+    color: var(--faint);
+    font-size: 0.82rem;
+  }
+  .or {
+    color: var(--faint);
+    font-size: 0.8rem;
+    margin: 0 0.35rem;
+  }
+  .none {
+    color: var(--faint);
+    font-size: 0.8rem;
+  }
+  .note {
+    color: var(--muted);
+    font-size: 0.9rem;
+    max-width: 48rem;
+  }
+</style>

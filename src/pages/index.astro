@@ -1,0 +1,350 @@
+---
+import { href } from "../lib/site";
+import Layout from "../layouts/Layout.astro";
+import PageToc from "../components/PageToc.astro";
+import { version, repo } from "../lib/arana";
+import { released, pautaEdition } from "../lib/version";
+import { command } from "../lib/commands";
+import { chordOf } from "../lib/keys";
+
+// The keys the home page shows, from the app's own registry and keymaps (scripts/gen-from-app.mjs).
+const keys = [
+  "palette.show",
+  "request.send",
+  "request.runAll",
+  "palette.requests",
+  "env.choose",
+  "request.importCurl",
+  "response.copyCurl",
+  "history.show",
+].map((id) => {
+  const c = command(id);
+  return { title: c.title, chord: chordOf(c) };
+});
+
+const features = [
+  {
+    title: "A form over the file",
+    body: "Method, URL, params, headers, body, auth, options and scripts, each in a tab. Only the lines you change are rewritten: comments and spacing stay yours.",
+    link: "/docs/requests",
+  },
+  {
+    title: "Send, cancel, Run All",
+    body: "Send one request, or run a whole file in order with its <code>@assert</code> checks and handlers, one cookie jar, and the results in one list.",
+    link: "/docs/run-all",
+  },
+  {
+    title: "Environments",
+    body: "<code>http-client.env.json</code> and its private twin, chosen per file and edited in the app. The same files Editora and other tools read.",
+    link: "/docs/environments",
+  },
+  {
+    title: "History shared with Editora",
+    body: "The last ten responses of each file, in Editora's history files, so what you send in either app shows up in both. Secrets are masked first.",
+    link: "/docs/history",
+  },
+  {
+    title: "Every action is a command",
+    body: "One palette finds commands, requests and environments. Greyed commands say why they can't run. Most have a key, and you can change any.",
+    link: "/docs/keyboard",
+  },
+  {
+    title: "CUA or Emacs",
+    body: "The usual <kbd>Ctrl+S</kbd> keys, with <kbd>Cmd</kbd> on a Mac, or <kbd>C-x C-s</kbd> and friends. Your own keys stay on top of either.",
+    link: "/docs/keyboard",
+  },
+  {
+    title: "Scripts, and asking first",
+    body: "JavaScript handlers and pre-request scripts run with Node.js. A file from someone else asks before it reads your secrets or runs anything.",
+    link: "/docs/scripts-and-secrets",
+  },
+  {
+    title: "The command line",
+    body: "<code>arana http</code> runs your files in a terminal or in CI, with a JUnit report and an exit status, exactly as the app does.",
+    link: "/docs/command-line",
+  },
+  {
+    title: "Six languages",
+    body: "English, Spanish, Portuguese, French, Italian and German, picked from your system or in Settings. Light and dark themes, and zoom.",
+    link: "/docs/settings",
+  },
+];
+
+const platforms = [
+  { name: "macOS", detail: "Apple Silicon and Intel · .dmg" },
+  { name: "Windows", detail: "x64 · .msi, per user" },
+  { name: "Linux", detail: "x64 and arm64 · .deb, .rpm, AppImage, .tar.gz" },
+];
+---
+
+<Layout>
+  <PageToc />
+  <main class="home" data-pagefind-body>
+    <section class="hero" id="top">
+      <p class="kicker">Desktop HTTP client</p>
+      <h1>Your <code>.http</code> files, from the keyboard</h1>
+      <p class="lede">
+        Arana opens every request in your <code>.http</code> files as a form, sends it, and writes back only what
+        you changed. It shares its engine and its history with
+        <a href="https://editora-project.dev">Editora</a>, and every action is a command with a key.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href={href("/docs/getting-started")}>Get started</a>
+        <a class="btn" href={`${repo}/releases`}>Download</a>
+        <a class="btn" href={repo}>GitHub</a>
+      </div>
+      <p class="meta">
+        {released ? `Version ${version}` : `${version} in development: no release yet`} · macOS, Windows, Linux ·
+        MIT · <a href={href("/docs/pauta")}>Pauta {pautaEdition}</a>
+      </p>
+    </section>
+
+    <section class="window" id="see-it" aria-label="Arana's window">
+      <span class="shot">
+        <img
+          class="shot-light"
+          src={href("/screenshots/window-light.webp")}
+          alt="Arana's window: the sidebar of requests, the request form, and a highlighted JSON response"
+          width="1360"
+          height="864"
+        />
+        <img class="shot-dark" src={href("/screenshots/window-dark.webp")} alt="" width="1360" height="864" />
+      </span>
+    </section>
+
+    <section id="why">
+      <h2>Why Arana</h2>
+      <div class="why">
+        <div>
+          <h3>The file stays yours</h3>
+          <p>
+            Plain text you can diff, review and keep in git. The form is a view of it, never a database beside it,
+            and a change from another program is never overwritten silently.
+          </p>
+        </div>
+        <div>
+          <h3>Keyboard first</h3>
+          <p>
+            Send, run all, switch environment, jump to a request: each has a key, and everything else is a few
+            letters away in the palette.
+          </p>
+        </div>
+        <div>
+          <h3>Nothing hidden</h3>
+          <p>
+            No account and no cloud. Arana's only request of its own is a daily update check you can turn off, and
+            it asks before a file uses your secrets.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="features">
+      <h2>Features</h2>
+      <div class="grid">
+        {
+          features.map((f) => (
+            <a class="card" href={href(f.link)}>
+              <h3>{f.title}</h3>
+              <p set:html={f.body} />
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section id="keys">
+      <h2>Keys</h2>
+      <p class="section-lead">
+        The ones you'll use most, in the default keymap. <a href={href("/keybindings")}>All of them</a>, in CUA and
+        Emacs.
+      </p>
+      <table class="keys">
+        <tbody>
+          {
+            keys.map((k) => (
+              <tr>
+                <td>{k.title}</td>
+                <td class="chord">{k.chord && <kbd data-mac={k.chord.mac}>{k.chord.pc}</kbd>}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </section>
+
+    <section id="download">
+      <h2>Download</h2>
+      <p class="section-lead">
+        Each installer has its own Java runtime: nothing else to install.
+        {!released && " Arana has no release yet; until the first one, build it from source."}
+      </p>
+      <div class="platforms">
+        {
+          platforms.map((p) => (
+            <a class="card" href={`${repo}/releases`}>
+              <h3>{p.name}</h3>
+              <p>{p.detail}</p>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section id="quickstart">
+      <h2>From source</h2>
+      <pre><code>git clone {repo}.git
+cd arana
+./arana ~/my-api               # the app, on a folder of .http files
+./arana http -e dev api.http   # the command-line runner</code></pre>
+      <p class="section-lead">Needs JDK 25; the Maven Wrapper fetches the rest.</p>
+    </section>
+  </main>
+</Layout>
+
+<style>
+  .home {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    padding: 0 1.25rem 2rem;
+  }
+  section {
+    margin: 4rem 0 0;
+    scroll-margin-top: 5rem;
+  }
+  .hero {
+    margin-top: 4rem;
+    text-align: center;
+  }
+  .kicker {
+    color: var(--accent);
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin: 0 0 0.75rem;
+  }
+  h1 {
+    font-size: clamp(2.1rem, 5vw, 3.3rem);
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+    margin: 0 auto 1.25rem;
+    max-width: 44rem;
+  }
+  h1 code {
+    font-size: 0.9em;
+    background: none;
+    border: none;
+    padding: 0;
+    color: var(--accent);
+  }
+  .lede {
+    color: var(--muted);
+    font-size: 1.15rem;
+    max-width: 40rem;
+    margin: 0 auto 2rem;
+  }
+  .actions {
+    display: flex;
+    gap: 0.75rem;
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+  .btn {
+    padding: 0.6rem 1.2rem;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    color: var(--text);
+    font-weight: 600;
+    background: var(--bg-soft);
+  }
+  .btn:hover {
+    text-decoration: none;
+    border-color: var(--accent);
+  }
+  .btn.primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+  }
+  .meta {
+    color: var(--faint);
+    font-size: 0.88rem;
+    margin-top: 1.25rem;
+  }
+  .window {
+    margin-top: 3rem;
+  }
+  h2 {
+    font-size: 1.8rem;
+    letter-spacing: -0.02em;
+    margin: 0 0 1rem;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 0 0 0.4rem;
+    color: var(--text);
+  }
+  .section-lead {
+    color: var(--muted);
+    margin: 0 0 1.5rem;
+  }
+  .why {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+  .why p {
+    color: var(--muted);
+    margin: 0;
+  }
+  .grid,
+  .platforms {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1rem;
+  }
+  .card {
+    display: block;
+    padding: 1.1rem 1.2rem;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: var(--bg-soft);
+    color: var(--text);
+  }
+  .card:hover {
+    text-decoration: none;
+    border-color: var(--accent);
+  }
+  .card p {
+    color: var(--muted);
+    margin: 0;
+    font-size: 0.93rem;
+  }
+  .keys {
+    width: 100%;
+    max-width: 36rem;
+    border-collapse: collapse;
+  }
+  .keys td {
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--border-soft);
+  }
+  .keys .chord {
+    text-align: right;
+  }
+  pre {
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1rem 1.25rem;
+    overflow-x: auto;
+  }
+  @media (max-width: 760px) {
+    .why,
+    .grid,
+    .platforms {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
