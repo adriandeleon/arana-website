@@ -362,13 +362,29 @@
           "description": "Puts the keyboard in the sidebar.",
           "keys": {
             "cua": [
+              "Alt+0"
+            ],
+            "mac": [
+              "Ctrl+0"
+            ],
+            "emacs": [
+              "C-x d"
+            ]
+          }
+        },
+        {
+          "id": "view.textZoomReset",
+          "title": "Reset the text zoom",
+          "description": "Puts the text back at its usual size, 13 pixels.",
+          "keys": {
+            "cua": [
               "Ctrl+0"
             ],
             "mac": [
               "Cmd+0"
             ],
             "emacs": [
-              "C-x d"
+              "C-c C-0"
             ]
           }
         },
@@ -477,6 +493,22 @@
           }
         },
         {
+          "id": "view.textZoomIn",
+          "title": "Zoom in on the text",
+          "description": "Makes the text of the request, the scripts and the response larger.",
+          "keys": {
+            "cua": [
+              "Ctrl+="
+            ],
+            "mac": [
+              "Cmd+="
+            ],
+            "emacs": [
+              "C-c C-="
+            ]
+          }
+        },
+        {
           "id": "view.uiZoomOut",
           "title": "Zoom out",
           "description": "Makes the whole interface one step smaller.",
@@ -489,6 +521,22 @@
             ],
             "emacs": [
               "C-x C--"
+            ]
+          }
+        },
+        {
+          "id": "view.textZoomOut",
+          "title": "Zoom out on the text",
+          "description": "Makes the text of the request, the scripts and the response smaller.",
+          "keys": {
+            "cua": [
+              "Ctrl+-"
+            ],
+            "mac": [
+              "Cmd+-"
+            ],
+            "emacs": [
+              "C-c C--"
             ]
           }
         }

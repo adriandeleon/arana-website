@@ -18,11 +18,16 @@ Arana's own state is in `~/.arana`, or in the folder `--config-dir <dir>`, `ARAN
 
 | File | What it holds |
 |---|---|
-| `state.json` | your settings, the last folder, the trusted folders, the window's layout, and the environment chosen for a file that has no history yet |
+| `settings.json` | what you choose in Settings, and the trusted folders |
+| `session.json` | where the window was and how big, whether it was maximized and the sidebar shown, the last folder and request, the recent folders, and the environment chosen for a file that has no history yet |
 | `arana-session.log` | this run's log, which Help → Debug Log shows and a problem report includes; the previous run's is `arana-session.prev.log` |
 
+Earlier development builds of Arana kept both in one `state.json`; the first start divides it into the two and keeps it as
+`state.json.split.bak`.
+
 One Arana runs per config folder: starting it again hands the folder to the open window. Two config folders
-are two independent Aranas.
+are two independent Aranas. A second one started on the same folder with `--new-instance` warns that the
+settings each saves may overwrite the other's.
 
 ## The response history
 

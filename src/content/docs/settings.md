@@ -36,6 +36,8 @@ it takes effect the next time Arana starts. Dates and numbers keep your system's
 
 ## Zoom and theme
 
+`cmd:view.textZoomIn`, `cmd:view.textZoomOut` and `cmd:view.textZoomReset` zoom the text of the request, the
+scripts and the response: the code font size, from 9 to 24 pixels.
 `cmd:view.uiZoomIn`, `cmd:view.uiZoomOut` and `cmd:view.uiZoomReset` zoom the whole window, menus included,
 from 80% to 200%. `cmd:view.theme` switches between light and dark.
 

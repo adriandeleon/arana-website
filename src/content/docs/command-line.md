@@ -8,7 +8,9 @@ order: 40
 ## Starting the app
 
 ```bash
-arana ~/my-api            # open a folder (or a .http file's folder); with none, the last one
+arana ~/my-api            # open a folder; with none, the last one
+arana a.http b.http       # open their folder, with a.http's first request open
+arana --no-session        # start without reopening the last folder and request
 arana --new-instance ~/b  # a second window, instead of handing the folder to the one running
 arana --version
 arana --report            # write a problem report here and open a prefilled GitHub issue, without the app
