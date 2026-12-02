@@ -13,8 +13,9 @@ pane shows the main ones, and `cmd:help.shortcuts` opens Settings → Keyboard, 
 ## The palette
 
 `cmd:palette.show` opens one list of everything: commands, the requests in the folder, and the environments.
-Type a few letters of any of them; `Enter` runs the selected row. A command that can't run right now is listed
-greyed, and the line under the list says why.
+Type a few letters of any of them; `Enter` runs the selected row. A command is found by the words of its name
+and of its id, and one whose name holds what you typed comes first. A command that can't run right now is
+listed greyed, and the line under the list says why.
 
 ![The palette: the folder's requests, then the commands with their keys](/screenshots/palette.png)
 
@@ -23,6 +24,19 @@ Narrower palettes:
 - `cmd:palette.commands`: commands only;
 - `cmd:palette.requests`: go to a request;
 - `cmd:env.choose`: choose an environment.
+
+These pickers, and every "Which …?" choice, name what they choose above the field and open on the value in
+force.
+
+### Moving in the list
+
+The arrows and `Page Up`/`Page Down` always move; `Ctrl+Home` and `Ctrl+End` go to the first and last row. The
+keymap's own keys move too: in Emacs, `cmd:nav.lineDown`, `cmd:nav.lineUp`, `cmd:nav.pageDown` and
+`cmd:nav.pageUp` (`C-n`, `C-p`, `C-v`, `M-v`), which Settings → Keyboard can change like any other.
+
+The **help key** opens the selected command's row on the [keybindings page](/keybindings): the first of
+`Ctrl+H`, `F1` and `Shift+F1` that your keymap leaves free. That is `Shift+F1` in CUA, `Ctrl+H` (Control) in its
+macOS variant, and `F1` in Emacs, which keeps `C-h` for its own keys.
 
 ## Menus
 
@@ -36,7 +50,7 @@ Arana ships two keymaps:
 - **CUA**, the default: `Ctrl+S` saves, `Ctrl+F` finds, `Ctrl+K` opens the palette. On macOS it uses `Cmd`
   where other systems use `Ctrl`.
 - **Emacs**: `C-x C-s` saves, `C-s` finds, `M-x` opens the palette. A chord with a space is a sequence: type
-  `C-x`, and the status bar shows it while it waits for the next key.
+  `C-x`, and the status bar lists the keys that can follow it, with what each one runs.
 
 `cmd:settings.keymap` or Settings → Keyboard switches between them. The [keybindings page](/keybindings) lists
 every command in both.

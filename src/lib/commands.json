@@ -117,6 +117,54 @@
           }
         },
         {
+          "id": "nav.pageDown",
+          "title": "Next page in a list",
+          "description": "Moves the selection down a page in the palette and pickers.",
+          "keys": {
+            "cua": [],
+            "mac": [],
+            "emacs": [
+              "C-v"
+            ]
+          }
+        },
+        {
+          "id": "nav.lineDown",
+          "title": "Next row in a list",
+          "description": "Moves the selection down one row in the palette and pickers.",
+          "keys": {
+            "cua": [],
+            "mac": [],
+            "emacs": [
+              "C-n"
+            ]
+          }
+        },
+        {
+          "id": "nav.pageUp",
+          "title": "Previous page in a list",
+          "description": "Moves the selection up a page in the palette and pickers.",
+          "keys": {
+            "cua": [],
+            "mac": [],
+            "emacs": [
+              "M-v"
+            ]
+          }
+        },
+        {
+          "id": "nav.lineUp",
+          "title": "Previous row in a list",
+          "description": "Moves the selection up one row in the palette and pickers.",
+          "keys": {
+            "cua": [],
+            "mac": [],
+            "emacs": [
+              "C-p"
+            ]
+          }
+        },
+        {
           "id": "app.quit",
           "title": "Quit",
           "description": "Saves and closes Arana.",

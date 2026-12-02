@@ -21,10 +21,12 @@ const bound = { cua: new Set(), mac: new Set(), emacs: new Set() };
 for (const c of commands.values()) for (const k of ["cua", "mac", "emacs"]) c.keys[k].forEach((x) => bound[k].add(x));
 
 // Keys the window's controls handle themselves, not through a command: moving in a list or a form, the
-// find bar's next and previous match while it has focus, closing a popup, F10 opening the menu bar.
+// find bar's next and previous match while it has focus, closing a popup, F10 opening the menu bar, and the
+// palette's own: Ctrl+Home and Ctrl+End to its ends, and its help key (the first of Ctrl+H, F1 and Shift+F1 the
+// keymap leaves free).
 const KEYS_OF_CONTROLS = new Set([
   "Esc", "Enter", "Shift+Enter", "Tab", "Shift+Tab", "Space", "Delete", "Up", "Down", "Left", "Right",
-  "Home", "End", "Page Up", "Page Down", "F10", "Ctrl+N", "Ctrl+J", "Ctrl+P", "Ctrl+K", "C-n", "C-p", "C-g",
+  "Home", "End", "Page Up", "Page Down", "F10", "Ctrl+Home", "Ctrl+End", "Shift+F1", "Ctrl+N", "Ctrl+J", "Ctrl+P", "Ctrl+K", "C-n", "C-p", "C-g",
 ]);
 
 const chordLike = /^(?:(?:Ctrl|Alt|Shift|Cmd|Option)\+\S+|F\d{1,2}|(?:[CMS]-\S+)(?: [CMS]-\S+)*)$/;
