@@ -14,7 +14,7 @@ saved at once: there is no OK button. Every setting is also a command in the pal
 | Page | What it sets |
 |---|---|
 | Appearance | the theme (follow the system, light, dark or high contrast), the language, the zoom, the code font size, line wrap and line numbers in the response, the status bar, and menus in the title bar |
-| Requests & scripts | where Node.js is (Browse, or Detect on your `PATH`) and how long a script may run |
+| Requests & scripts | where Node.js is (Browse, or Detect on your `PATH`), how long a script may run, and the Doctor, which checks your setup |
 | History | sharing the response history with Editora, where it is kept, and clearing the open file's |
 | Trusted folders | the folders whose secrets and scripts are used without asking; `Delete` removes one |
 | Keyboard | the keymap (CUA, Emacs, IntelliJ, VS Code or Sublime Text) and every command's key: see [Keyboard and keymaps](/docs/keyboard) |

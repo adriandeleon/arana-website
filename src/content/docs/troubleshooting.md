@@ -1,6 +1,6 @@
 ---
 title: Troubleshooting
-description: The status bar and the Message Log, the Debug Log, and reporting a problem.
+description: The status bar and the Message Log, the Doctor, the Debug Log, and reporting a problem.
 category: Help
 order: 10
 ---
@@ -12,6 +12,13 @@ choose `cmd:view.messageLog`, to see every message of this session, newest first
 `cmd:messageLog.copy` copies them.
 
 ![The Message Log](/screenshots/message-log.png)
+
+## The Doctor
+
+`cmd:help.doctor` checks what Arana needs outside itself: Node.js, the Java and JavaFX it runs on, the folders it
+saves its settings and history to, and the folder you have open. Each row is OK, a warning or failed, and a row
+with a problem says what to do about it, with a link to what is missing. Node.js missing is only a warning: just
+request scripts need it. Settings → Requests & scripts opens it too.
 
 ## The Debug Log
 

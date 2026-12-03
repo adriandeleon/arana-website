@@ -2100,6 +2100,19 @@
           }
         },
         {
+          "id": "help.doctor",
+          "title": "Doctor",
+          "description": "Checks Node.js, Java and the folders Arana uses, and says how to fix what fails.",
+          "keys": {
+            "cua": [],
+            "mac": [],
+            "emacs": [],
+            "intellij": [],
+            "vscode": [],
+            "sublime": []
+          }
+        },
+        {
           "id": "help.documentation",
           "title": "Documentation",
           "description": "Opens Arana's documentation in the browser.",

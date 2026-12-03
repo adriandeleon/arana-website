@@ -42,7 +42,8 @@ The checks' and tests' results are in the response's **Tests** tab.
 JavaScript handlers and pre-request scripts run with Node.js. Arana finds `node` on your `PATH`; Settings →
 Requests & scripts can point it at another one (Browse, or Detect), and sets how long a script may run before
 it is stopped (10 seconds by default). Without Node.js, the rest of the request still works and the response
-says the scripts didn't run.
+says the scripts didn't run. `cmd:help.doctor` checks that the Node.js Arana would use runs, and says what to
+install when it doesn't.
 
 ## Secrets from your system
 
